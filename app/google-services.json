@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "692959225819",
+    "firebase_url": "https://mane-kelsa-a722e-default-rtdb.firebaseio.com",
+    "project_id": "mane-kelsa-a722e",
+    "storage_bucket": "mane-kelsa-a722e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692959225819:android:02b0b5d06584ae773ae9fe",
+        "android_client_info": {
+          "package_name": "com.manekelsa.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "692959225819-juo2hokvmbrgqo658fqcbb4rmvfntl6v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.manekelsa.app",
+            "certificate_hash": "a6e835db63f61968754aec73ca1d312d4ce7e876"
+          }
+        },
+        {
+          "client_id": "692959225819-6t8vo1hh4o5hqslnamag4s0evptatpbc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ8UpHqtv6bORiLdlq-VMAo3pEJQIa6Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "692959225819-6t8vo1hh4o5hqslnamag4s0evptatpbc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

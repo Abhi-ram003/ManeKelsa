@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ</string>
+    <string name="change_language">ಕನ್ನಡ / English</string>
+    <string name="splash_subtitle">ನಿಮ್ಮ ಊರಿನ ಕೆಲಸಗಾರರ ಪಟ್ಟಿ</string>
+    <string name="login_title">ಹತ್ತಿರದ ಕೆಲಸ ಹುಡುಕಿ ಅಥವಾ ಕೆಲಸ ನೀಡಿ</string>
+    <string name="choose_role_title">ನೀವು ಯಾರು?</string>
+    <string name="choose_role_subtitle">ಮುಂದುವರಿಸಲು ಒಂದು ಆಯ್ಕೆ ಆರಿಸಿ</string>
+    <string name="i_am_worker">ನಾನು ಕೆಲಸಗಾರ</string>
+    <string name="i_am_employer">ನಾನು ಬಳಕೆದಾರ</string>
+    <string name="worker_login_title">ಕೆಲಸಗಾರ ಲಾಗಿನ್</string>
+    <string name="employer_login_title">ಬಳಕೆದಾರ ಲಾಗಿನ್</string>
+    <string name="worker_register_title">ಕೆಲಸಗಾರ ನೋಂದಣಿ</string>
+    <string name="employer_register_title">ಬಳಕೆದಾರ ನೋಂದಣಿ</string>
+    <string name="create_account">ಖಾತೆ ರಚಿಸಿ</string>
+    <string name="back_to_login">ಲಾಗಿನ್ ಗೆ ಹಿಂದಿರುಗಿ</string>
+    <string name="name">ಹೆಸರು</string>
+    <string name="email">ಜಿಮೇಲ್ / ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="phone">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="worker">ಕೆಲಸಗಾರ</string>
+    <string name="employer">ಬಳಕೆದಾರ</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="enter_valid_details">ಹೆಸರು, ಸರಿಯಾದ ಇಮೇಲ್ ಮತ್ತು 6 ಅಕ್ಷರಗಳ ಪಾಸ್ವರ್ಡ್ ಹಾಕಿ.</string>
+    <string name="workers_near_you">ನಿಮ್ಮ ಹತ್ತಿರದ ಕೆಲಸಗಾರರು</string>
+    <string name="filter_skill">ಕೆಲಸ ಆಯ್ಕೆ</string>
+    <string name="refresh_location">ನನ್ನ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="no_workers">ಇನ್ನೂ ಕೆಲಸಗಾರರು ಸಿಗಲಿಲ್ಲ.</string>
+    <string name="call">ಕರೆ ಮಾಡಿ</string>
+    <string name="available">ಲಭ್ಯ</string>
+    <string name="not_available">ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="rate_format">ರೂ. %1$d / ದಿನ</string>
+    <string name="rating_format">ಲೈಕ್ %1$d</string>
+    <string name="worker_dashboard">ಕೆಲಸಗಾರ ಡ್ಯಾಶ್ಬೋರ್ಡ್</string>
+    <string name="complete_profile">ನಿಮ್ಮ ವಿವರ ಪೂರ್ಣಗೊಳಿಸಿ</string>
+    <string name="available_today">ನಾನು ಇಂದು ಲಭ್ಯ</string>
+    <string name="edit_profile">ಕೆಲಸಗಾರ ವಿವರ ಸೇರಿಸಿ / ಬದಲಿಸಿ</string>
+    <string name="logout">ಲಾಗೌಟ್</string>
+    <string name="profile_title">ಕೆಲಸಗಾರ ವಿವರ</string>
+    <string name="profile_image">ಪ್ರೊಫೈಲ್ ಚಿತ್ರ</string>
+    <string name="choose_profile_image">ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="skill">ಕೆಲಸ</string>
+    <string name="daily_rate">ದಿನದ ದರ</string>
+    <string name="capture_location">ಈಗಿನ ಸ್ಥಳ ಬಳಸಿ</string>
+    <string name="save_profile">ಉಳಿಸಿ</string>
+    <string name="location_format">ಸ್ಥಳ: %1$.5f, %2$.5f</string>
+    <string name="user_location_format">ನಿಮ್ಮ ಸ್ಥಳ: %1$.5f, %2$.5f</string>
+    <string name="user_location_missing">ಹತ್ತಿರದ ಕೆಲಸಗಾರರನ್ನು ತೋರಿಸಲು ಸ್ಥಳ ಅನುಮತಿ ಬೇಕು</string>
+    <string name="worker_location_missing">ಕೆಲಸಗಾರ ಸ್ಥಳ ಇನ್ನೂ ಸೇರಿಸಿಲ್ಲ</string>
+    <string name="location_not_found">ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. ಲೊಕೇಶನ್ ಆನ್ ಮಾಡಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="enter_complete_profile">ಎಲ್ಲ ವಿವರ ಹಾಕಿ ಮತ್ತು ಸ್ಥಳ ಹಿಡಿಯಿರಿ.</string>
+    <string name="profile_saved">ವಿವರ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="rating_title">ಕೆಲಸಗಾರರಿಗೆ ರೇಟಿಂಗ್ ನೀಡಿ</string>
+    <string name="rating_message">ಒಳ್ಳೆಯ ಕೆಲಸಕ್ಕೆ ಥಂಬ್ಸ್ ಅಪ್ ಕೊಡುತ್ತೀರಾ?</string>
+    <string name="thumbs_up">ಥಂಬ್ಸ್ ಅಪ್</string>
+    <string name="reviews">ವಿಮರ್ಶೆಗಳು</string>
+    <string name="write_review">ವಿಮರ್ಶೆ ಬರೆಯಿರಿ</string>
+    <string name="submit_review">ವಿಮರ್ಶೆ ಉಳಿಸಿ</string>
+    <string name="no_reviews">ಇನ್ನೂ ವಿಮರ್ಶೆಗಳಿಲ್ಲ.</string>
+    <string name="enter_review">ದಯವಿಟ್ಟು ವಿಮರ್ಶೆ ಬರೆಯಿರಿ.</string>
+    <string name="review_saved">ವಿಮರ್ಶೆ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="review_failed">ವಿಮರ್ಶೆ ಉಳಿಸಲು ಆಗಲಿಲ್ಲ</string>
+    <string name="continue_with_google">Google ಮೂಲಕ ಮುಂದುವರಿಸಿ</string>
+    <string name="google_login_not_configured">Google login setup is pending. Add Web client ID in strings.xml.</string>
+    <string-array name="worker_skills">
+        <item>Cleaner</item>
+        <item>Gardener</item>
+        <item>Plumber</item>
+        <item>Electrician</item>
+        <item>Painter</item>
+        <item>Cook</item>
+        <item>Driver</item>
+        <item>Carpenter</item>
+    </string-array>
+    <string-array name="skills_filter">
+        <item>All skills</item>
+        <item>Cleaner</item>
+        <item>Gardener</item>
+        <item>Plumber</item>
+        <item>Electrician</item>
+        <item>Painter</item>
+        <item>Cook</item>
+        <item>Driver</item>
+        <item>Carpenter</item>
+    </string-array>
+</resources>

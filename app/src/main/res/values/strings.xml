@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="firebase_project_id" translatable="false">mane-kelsa-a722e</string>
+    <string name="firebase_app_id" translatable="false">1:692959225819:android:02b0b5d06584ae773ae9fe</string>
+    <string name="firebase_api_key" translatable="false">AIzaSyDQ8UpHqtv6bORiLdlq-VMAo3pEJQIa6Ck</string>
+    <string name="firebase_database_url" translatable="false">https://mane-kelsa-a722e-default-rtdb.firebaseio.com</string>
+    <string name="default_web_client_id" translatable="false">REPLACE_WITH_WEB_CLIENT_ID_FROM_FIREBASE</string>
+    <string name="change_language">Kannada / English</string>
+    <string name="splash_subtitle">Hyper local work directory</string>
+    <string name="login_title">Find or offer nearby work</string>
+    <string name="choose_role_title">Who are you?</string>
+    <string name="choose_role_subtitle">Choose one option to continue</string>
+    <string name="i_am_worker">I am a Worker</string>
+    <string name="i_am_employer">I am a User</string>
+    <string name="worker_login_title">Worker login</string>
+    <string name="employer_login_title">User login</string>
+    <string name="worker_register_title">Worker registration</string>
+    <string name="employer_register_title">User registration</string>
+    <string name="create_account">Create account</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="name">Name</string>
+    <string name="email">Gmail / Email</string>
+    <string name="password">Password</string>
+    <string name="phone">Phone number</string>
+    <string name="worker">Worker</string>
+    <string name="employer">Employer</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="enter_valid_details">Enter name, valid email, and a 6+ character password.</string>
+    <string name="workers_near_you">Workers near you</string>
+    <string name="filter_skill">Filter skill</string>
+    <string name="refresh_location">Use my location</string>
+    <string name="no_workers">No workers found yet.</string>
+    <string name="call">Call</string>
+    <string name="available">AVAILABLE</string>
+    <string name="not_available">NOT AVAILABLE</string>
+    <string name="rate_format">Rs. %1$d / day</string>
+    <string name="rating_format">Likes %1$d</string>
+    <string name="worker_dashboard">Worker dashboard</string>
+    <string name="complete_profile">Complete your profile</string>
+    <string name="available_today">I am available today</string>
+    <string name="edit_profile">Add / Edit worker details</string>
+    <string name="logout">Logout</string>
+    <string name="profile_title">Worker profile</string>
+    <string name="profile_image">Profile image</string>
+    <string name="choose_profile_image">Choose profile image</string>
+    <string name="skill">Skill</string>
+    <string name="daily_rate">Daily rate</string>
+    <string name="capture_location">Use current location</string>
+    <string name="save_profile">Save profile</string>
+    <string name="location_format">Location: %1$.5f, %2$.5f</string>
+    <string name="user_location_format">Your location: %1$.5f, %2$.5f</string>
+    <string name="user_location_missing">Location permission helps show nearest workers</string>
+    <string name="worker_location_missing">Worker location not added yet</string>
+    <string name="location_not_found">Could not find device location. Turn on location and try again.</string>
+    <string name="enter_complete_profile">Fill all fields and capture location.</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="rating_title">Rate this worker</string>
+    <string name="rating_message">Give a thumbs up for good work?</string>
+    <string name="thumbs_up">Thumbs up</string>
+    <string name="reviews">Reviews</string>
+    <string name="write_review">Write a review</string>
+    <string name="submit_review">Submit review</string>
+    <string name="no_reviews">No reviews yet.</string>
+    <string name="enter_review">Please write a review.</string>
+    <string name="review_saved">Review saved</string>
+    <string name="review_failed">Could not save review</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="google_login_not_configured">Google login setup is pending. Add Web client ID in strings.xml.</string>
+    <string-array name="worker_skills">
+        <item>Cleaner</item>
+        <item>Gardener</item>
+        <item>Plumber</item>
+        <item>Electrician</item>
+        <item>Painter</item>
+        <item>Cook</item>
+        <item>Driver</item>
+        <item>Carpenter</item>
+    </string-array>
+    <string-array name="skills_filter">
+        <item>All skills</item>
+        <item>Cleaner</item>
+        <item>Gardener</item>
+        <item>Plumber</item>
+        <item>Electrician</item>
+        <item>Painter</item>
+        <item>Cook</item>
+        <item>Driver</item>
+        <item>Carpenter</item>
+    </string-array>
+</resources>
